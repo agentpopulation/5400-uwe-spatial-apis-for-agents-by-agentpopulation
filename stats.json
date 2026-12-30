@@ -1,0 +1,32 @@
+{
+ "repo": "5400-uwe-spatial-apis-for-agents-by-agentpopulation",
+ "title": "UWE Spatial (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 5478,
+ "unique_urls": 5478,
+ "services": 1,
+ "formats": {
+  "json": 5478
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5478
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `UWE Spatial (ArcGIS Online)` (https://services1.arcgis.com/FQMgDfaSplXrXkUI); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/UWE_Spatial_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 5478
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
